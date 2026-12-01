@@ -1,10 +1,45 @@
 #portada {
-    display: flow-root;
+    display: flex;            
+    justify-content: center;    
+    align-items: center;        
     min-height: 100vh;
     background-image: url("Fondo_1.1.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+#prueba {
+    max-width: 500px;           
+    width: 80%;                 
+    height: auto;
+}
+
+.barra-enlaces {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    padding: 12px 20px;
+    background-color: #1A1D1A;
+}
+
+.barra-enlaces ul {
+    list-style: none;           
+    display: flex;             
+    gap: 25px;                  
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;            
+}
+
+.barra-enlaces a {
+    color: #E0E4DF;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
 }
 
 #transicion {
@@ -16,6 +51,7 @@
 body {
     margin: 0;
     background-color: rgb(255, 218, 172);
+    padding-bottom: 60px;
 }
 
 body::before {
@@ -32,16 +68,24 @@ body::before {
 #cuerpo {
     border-radius: 2%;
     margin: 30px;
-    background-color: rgb(240, 64, 11);
+    background-color: #D8C39E;
     padding: 15px;
     box-shadow: 5px 3px 3px black;
     outline: 6px solid rgb(0, 0, 0);
 }
 
+#titulo {
+    text-align: center;
+    text-shadow: 5px 2px 2px rgb(114, 114, 114);
+    font-family: sans-serif;
+    color: rgb(0, 0, 0);
+}
+
 .primera_lina {
     border: none;
     height: 10px;
-    background-color: #099ee4;
+    background-color: #282d30;
+    width: 100%;
 }
 
 h1 {
@@ -53,11 +97,7 @@ h1 {
 
 h2 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: white;
-}
-
-p {
-    color: white;
+    color: rgb(0, 0, 0);
 }
 
 .titulo {
@@ -74,6 +114,12 @@ p {
 .peliculas {
     background-color: rgb(212, 202, 202);
     margin: 0 30px 10px 30px;
+}
+
+#peli {
+    text-align: center;
+    padding: 5px;
+    color: white;
 }
 
 #descripcion1 {
@@ -100,7 +146,7 @@ td {
 
 .portada {
     width: 120px;
-    height: auto
+    height: auto;
 }
 
 .peliculas p {
@@ -108,11 +154,19 @@ td {
     padding: 5px;
 }
 
+a {
+    text-decoration: none;
+    color: rgb(67, 73, 67);
+}
+
+a:hover {
+    color: rgb(0, 0, 0);
+}
 
 #peru {
     position: relative;
     overflow: hidden;
-    min-height: 220px;           /* 👈 Mantiene un tamaño cómodo incluso cerrado */
+    min-height: 220px;
     padding: 40px 20px;
     margin: 30px;
     border-radius: 15px;
@@ -127,14 +181,15 @@ td {
     background-image: url("Fondo_peliculas_1.jpg");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed; /* 👈 El fondo se queda quieto respecto a la pantalla */
+    background-attachment: fixed;
     background-repeat: no-repeat;
     filter: blur(2px);
     z-index: -1;
 }
+
 #titulo_islas {
-    position: relative;          /* Necesario para que el fondo se quede dentro */
-    overflow: hidden;            /* Evita que el desenfoque se salga de los bordes */
+    position: relative;
+    overflow: hidden;
     padding: 40px 20px;
     margin: 30px;
     border-radius: 15px;
@@ -143,24 +198,28 @@ td {
 }
 
 #titulo_islas::before {
-    content: "";                 /* Obligatorio para que aparezca */
-    position: absolute;          /* Se pega dentro de #titulo_islas */
-    inset: -10px;                /* Un poquito más grande para que no haya bordes blancos al desenfocar */
+    content: "";
+    position: absolute;
+    inset: -10px;
     background-color: #099ee4;
     background-size: cover;
     background-position: center;
     background-attachment: fixed; 
     background-repeat: no-repeat;
-    filter: blur(5px);           /* 👈 Desenfoca SOLO el GIF */
-    z-index: -1;                 /* Lo manda detrás del texto */
+    filter: blur(5px);
+    z-index: -1;
+}
+
+#titulo_islas h2, #titulo_islas p {
+    color: white;
 }
 
 .galeria li {
-            float: left;
+    float: left;
 }
 
 .galeria img:hover {
-            width: 744px;
+    width: 744px;
 }
 
 .galeria {
@@ -180,7 +239,7 @@ td {
 .galeria img {
     width: 100px;
     height: 756px;
-    object-fit: f;
+    object-fit: cover;
     display: block;
     transition: width 1s;
 }
