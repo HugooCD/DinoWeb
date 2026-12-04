@@ -171,7 +171,6 @@ a:hover {
     margin: 30px;
     border-radius: 15px;
     outline: 6px solid black;
-    text-shadow: 2px 2px 4px black;
 }
 
 #peru::before {
@@ -201,7 +200,7 @@ a:hover {
     content: "";
     position: absolute;
     inset: -10px;
-    background-color: #099ee4;
+    background-color: #9cb3be;
     background-size: cover;
     background-position: center;
     background-attachment: fixed; 
@@ -249,4 +248,14 @@ a:hover {
 #perufinal{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-style: color rgb(206, 97, 97);
+}
+
+#video-integrado {
+    margin: 30px;
+}
+
+#video-integrado video {
+    display: block;
+    width: 100%;
+    border: 3px solid black;
 }
