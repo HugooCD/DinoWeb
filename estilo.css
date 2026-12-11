@@ -1,8 +1,17 @@
-/* Estilos generales */
 body {
     margin: 0;
     padding-bottom: 60px;
     background-color: #9E9A78;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body::before {
@@ -10,7 +19,7 @@ body::before {
     position: fixed;
     inset: 0;
     z-index: -1;
-    background-image: url("Fondo1.2.jpg");
+    background-image: url("imagenes/Fondo1.2.jpg");
     background-position: center;
     background-size: cover;
     filter: blur(2px);
@@ -37,13 +46,13 @@ a:hover {
     color: #C9A24D;
 }
 
-/* Portada */
+
 #portada {
     display: flex;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-    background-image: url("Fondo_1.1.jpg");
+    background-image: url("imagenes/Fondo_1.1.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -58,6 +67,7 @@ a:hover {
 .barra-enlaces {
     position: fixed;
     bottom: 0;
+    left: 0;
     z-index: 100;
     display: flex;
     justify-content: center;
@@ -93,7 +103,7 @@ a:hover {
     backdrop-filter: blur(2px);
 }
 
-/* Introducción */
+/* ===== Introducción ===== */
 #cuerpo {
     margin: 30px;
     padding: 15px;
@@ -117,7 +127,7 @@ a:hover {
     background-color: #3F5138;
 }
 
-/* Películas */
+
 #peru {
     position: relative;
     min-height: 220px;
@@ -133,7 +143,7 @@ a:hover {
     position: absolute;
     inset: -10px;
     z-index: -1;
-    background-image: url("Fondo_peliculas_1.jpg");
+    background-image: url("imagenes/Fondo_peliculas_1.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -174,7 +184,7 @@ table {
     table-layout: fixed;
 }
 
-th,td {
+th, td {
     padding: 5px;
     border: 1px solid #17251B;
     color: #17251B;
@@ -190,7 +200,7 @@ td {
     height: auto;
 }
 
-/* Islas */
+
 #titulo_islas {
     position: relative;
     margin: 30px;
@@ -215,6 +225,7 @@ td {
 }
 
 .galeria {
+    box-sizing: content-box;
     width: 1800px;
     height: 756px;
     margin: 15px auto;
@@ -246,7 +257,7 @@ td {
     width: 1200px;
 }
 
-/* Video */
+
 #video-integrado {
     margin: 30px;
     padding: 20px;
@@ -259,6 +270,73 @@ td {
 
 #video-integrado video {
     display: block;
-    width: 100%;
+    width: 50%;
+    margin: 0 auto; /* Centra el video horizontalmente */
 }
 
+
+#perufinal {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #FFFFFF;
+    text-shadow: 2px 2px 3px #17251B;
+    background-image: url("imagenes/Fondo1.2.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+#contacto {
+    padding-right: 12px;
+    padding-left: 12px;
+}
+
+#perucontac {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #C9A24D;
+}
+
+#contacto label,
+#contacto button {
+    color: #F2EBDD;
+}
+
+#contacto input,
+#contacto textarea {
+    border: 2px solid #79866B;
+    background-color: #ECE3C7;
+    color: #17251B;
+}
+
+#contacto input:focus,
+#contacto textarea:focus {
+    outline: none;
+    border-color: #C9A24D;
+}
+
+#contacto button {
+    border: 2px solid #C9A24D;
+    background-color: #17251B;
+    cursor: pointer;
+}
+
+#contacto button:hover {
+    background-color: #C9A24D;
+    color: #17251B;
+}
+
+#terminoss {
+    color: #F2EBDD;
+}
+
+#terminoss a {
+    color: #0cebcd;
+    text-shadow: 2px 2px 3px #000000;
+    text-decoration: none;
+}
+
+#terminoss a:hover {
+    color: #FFFFFF;
+}
+
+#ig {
+    color: #fa8e00;
+}
